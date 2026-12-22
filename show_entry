@@ -1,6 +1,6 @@
-import xml.etree.cElementTree as ET
+import xml.etree.ElementTree as ET
 
-tree = ET.ElementTree(file="bomber_output/bomber_output_part1.xml")
+tree = ET.ElementTree(file="archive/bomber_output/bomber_output_part1.xml")
 root = tree.getroot()
 
 

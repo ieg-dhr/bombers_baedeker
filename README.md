@@ -1,11 +1,63 @@
 # Bomber's Baedeker
 
+„The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities“ (2. Auflage, 1944) wurde im Zweiten Weltkrieg vom britischen Foreign Office und dem Ministry of Economic Warfare zusammengestellt. Das zweibändige Werk verzeichnet deutsche Städte mit ihrer kriegswichtigen Infrastruktur und Industrie. Dieses Repository enthält den Volltext als TEI/XML, die Vorstufen und den Code, mit dem die ersten XML-Fassungen erzeugt wurden.
+
+## Die TEI-Fassung
+
+**[tei/bombers_baedeker.xml](tei/bombers_baedeker.xml)** ist die maßgebliche Fassung: beide Bände mit Register, Seitenumbrüchen und Links zum [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051).
+
+* Veröffentlicht auf Zenodo: [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022)
+* Die Datei in diesem Repository enthält Korrekturen, die in der Zenodo-Version v1 noch fehlen. Sie sind in [tei/CHANGELOG.md](tei/CHANGELOG.md) verzeichnet.
+
+Prüfen lässt sich die Datei mit dem Projektschema:
+
+```
+xmllint --noout --relaxng common/bombers_baedeker.rng tei/bombers_baedeker.xml
+```
+
+Das Schema `common/bombers_baedeker.rng` ist eine Anpassung der TEI (P5, Version 4.3.0) und lässt nur die Elemente zu, die in der Datei vorkommen.
+
+Die XSL-Transformation in `trans/` (XSLT 2.0) hat aus der korrigierten XML-Fassung das Grundgerüst der TEI-Datei erzeugt: Orte und Branchen. Sie besteht aus zwei Schritten, zuerst `xml_start2xml_1_structure.xsl`, dann `xml_start2xml_2_rework.xsl`. Header, einzelne Betriebe mit Prioritäten und Registerverweise wurden danach ergänzt. Die Eingabedatei ist nicht veröffentlicht.
+
+Datenmodell und Transformation stammen von [textloop](https://textloop.de/) (Martina Gödel) in Zusammenarbeit mit Thorsten Wübbena.
+
+## Zitieren
+
+> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v1. Zenodo, 2022. https://doi.org/10.5281/zenodo.7056750
+
+Die Angaben stehen maschinenlesbar in [CITATION.cff](CITATION.cff).
+
+## In der Lehre
+
+Schmunk, Stefan: Lehrszenario zur Vermittlung von Dateninterpretation, Kontextualisierung historischer Informationssysteme und Visualisierung: Datensatz „Bomber's Baedeker“. Zenodo, 2025. https://doi.org/10.5281/zenodo.16811548 (Sammlung von Lehrszenarien der Task Area „Data Literacy“, NFDI4Memory)
+
+## Lizenz
+
+* **Daten und Texte:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), siehe [LICENSE-DATA](LICENSE-DATA). Das gilt für alles, was kein Code ist. Die Zenodo-Version v1 der TEI-Fassung steht unter CC BY 4.0. Bitte das Leibniz-Institut für Europäische Geschichte (IEG) nennen.
+* **Code:** GPL-3.0, siehe [LICENSE](LICENSE). Das betrifft `functions.py`, `run_extraction.py`, `show_entry` und die Skripte in `preprocessing_algorithm/` und `extract_city_page_url/`, das Schema in `common/` und die XSL-Dateien in `trans/`.
+* **Hinweis:** Das Schema enthält Material des TEI Consortium, das unter der BSD-2-Lizenz oder CC BY-SA 3.0 steht. Der Vermerk in der Datei muss erhalten bleiben.
+
+## Aufbau des Repositorys
+
+Ordner | Inhalt
+-------- | ----------
+`tei/` | TEI-Fassung und Änderungsverzeichnis
+`common/` | Projektschema (RELAX NG)
+`trans/` | XSL-Transformation von der XML- zur TEI-Fassung
+`archive/` | frühere Fassungen, siehe [archive/README.md](archive/README.md)
+`bomber_input/` | OCR-Texte der beiden Bände, roh und bereinigt
+`city_index/` | Städteregister
+`extract_city_page_url/` | Zuordnung der Seiten zu den Links der UB Mainz
+`preprocessing_algorithm/` | Skript zur Bereinigung des OCR-Textes
+`visualisation/` | Koordinaten für den DARIAH-DE Geo-Browser
+`docs/` | Projektseite (GitHub Pages)
+
 ## Automatische Extraktion strukturierter Daten mit Python
 
 Dieses Projekt beinhaltet die automatische Extraktion strukturierter Daten aus Text und deren Speicherung
 in XML-Format.
 
-Dieses README liefert einen Überblick über die Funktionsweise des Programmcodes. Bei Fragen können Sie gerne
+Der folgende Teil beschreibt das Skript von 2020/21, mit dem die Vorstufen in `archive/bomber_output` erzeugt wurden. Er liefert einen Überblick über die Funktionsweise des Programmcodes. Bei Fragen können Sie gerne
 Kontakt aufnehmen.
 
 ### Starten des Programms
@@ -20,12 +72,12 @@ Die Eingabedateien befinden sich im Ordner "bomber_input":
 * BB1_CLEAN_H_C_V2.txt für Band 1
 * BB2_CLEAN_H_C_V2.txt für Band 2 
 
-Die Ausgabedateien befinden sich im Ordner "bomber_output":
+Das Skript schreibt in den Ordner "bomber_output", den es bei Bedarf anlegt. Die archivierten Ausgabedateien befinden sich im Ordner "archive/bomber_output":
 * bomber_output_part1.xml für Band 1
 * bomber_output_part2.xml für Band 2
 
 #### Ergänzung
-Im Verzeichnis "bomber_output_ext" befinden sich nochmals überabeitete Ausgabedateien (Postscripts und Karten mit URLs hinzugefügt, fehlende Prios mit (N/A) ergänzt).
+Im Verzeichnis "archive/bomber_output_ext" befinden sich nochmals überabeitete Ausgabedateien (Postscripts und Karten mit URLs hinzugefügt, fehlende Prios mit (N/A) ergänzt).
 
 ### Funktionsweise des Algorithmus
 

@@ -1,4 +1,8 @@
+import os
 from functions import *
+
+# Ausgabeordner anlegen, falls er fehlt
+os.makedirs("bomber_output", exist_ok=True)
 
 print("Starting...\n\n")
 

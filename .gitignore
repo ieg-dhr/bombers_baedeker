@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Ausgabe von run_extraction.py (die archivierte Fassung liegt in archive/bomber_output)
+/bomber_output/
+__pycache__/
