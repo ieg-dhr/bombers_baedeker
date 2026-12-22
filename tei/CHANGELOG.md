@@ -9,5 +9,6 @@
 * Fehlende `xml:id` bei weiteren 24 Seitenumbrüchen ergänzt, damit Verweise auf sie funktionieren.
 * 41 defekte Seitenverweise im Register berichtigt und elf Einträge ohne Verweis verlinkt.
 * Lizenz von CC BY 4.0 auf CC BY-SA 4.0 geändert. Die Zenodo-Version v1 bleibt unter CC BY 4.0.
+* Fehlende Betriebe nach dem Digitalisat ergänzt: Bous (Mannesmann), Burscheid (Goetzwerke), Lechfeld (Airfield) und Oschersleben (AGO). Sie waren bei der XSL-Transformation verloren gegangen, weil bei diesen Orten die Einwohnerzahl fehlt.
 
-Der transkribierte Text ist unverändert.
+Darüber hinaus ist der transkribierte Text unverändert.

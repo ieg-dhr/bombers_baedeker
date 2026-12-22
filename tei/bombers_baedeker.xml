@@ -1263,7 +1263,12 @@ decls="#WGS84"/><dimensions type="distance-from-london">
 <dim unit="miles"/>
 </dimensions><population>
 <desc/>
-</population></placeName></item>
+</population></placeName><list type="industries_infrastructure">
+<item><label n="Engineering_and_Armaments">Engineering and Armaments</label>
+<list type="companies_public-facilities">
+<item><label>Mannesmann Bous</label> <measure><num>(2)</num><unit unitRef="#priority-rating">priority</unit></measure><p>The Mannesmann Röhrenwerke A.G. at Bous specialize in the manufacture of compressed cylinders, various types of pipings, sections and fittings. Since the war one or more departments are engaged on the productions of bomb casings. 2,000 to 3,000 workers are employed.</p></item>
+</list></item>
+</list></item>
 <item n="BRACKWEDE"><placeName><settlement>BRACKWEDE</settlement><region>Westphalia</region><geo
 decls="#WGS84">52.,8.30</geo><dimensions
 type="distance-from-london">
@@ -1649,7 +1654,12 @@ decls="#WGS84"/><dimensions type="distance-from-london">
 <dim unit="miles"/>
 </dimensions><population>
 <desc/>
-</population></placeName></item>
+</population></placeName><list type="industries_infrastructure">
+<item><label n="Engineering_and_Armaments">Engineering and Armaments</label>
+<list type="companies_public-facilities">
+<item><label>Goetzwerke Burscheid</label> <measure><num>(3)</num><unit unitRef="#priority-rating">priority</unit></measure><p>The firm of Goetzwerke, Friedrich Goetze A.G. at Burscheid employ 1,000 workers on the manufacture of components for internal combustion engines, particularly piston rings.</p></item>
+</list></item>
+</list></item>
 <item n="CASSEL"><placeName><settlement><pb n="115" xml:id="page_115" facs="https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/454255"/>CASSEL</settlement><region/><geo decls="#WGS84"/><dimensions
 type="distance-from-london">
 <dim unit="miles"/>
@@ -5985,7 +5995,12 @@ type="distance-from-london">
 <dim unit="miles">555 miles</dim>
 </dimensions><population>
 <desc/>
-</population></placeName><p>Lechfeld is a railway halt on a branch railway which follows the course of the river Lech to the South of Augsburg. On the "Lechfeld”, which is the name given to wide plain through which the river flows, is an aircraft experimental station.</p></item>
+</population></placeName><p>Lechfeld is a railway halt on a branch railway which follows the course of the river Lech to the South of Augsburg. On the "Lechfeld”, which is the name given to wide plain through which the river flows, is an aircraft experimental station.</p><list type="industries_infrastructure">
+<item><label n="Aircraft_and_Aero-Engines">Aircraft and Aero-Engines</label>
+<list type="companies_public-facilities">
+<item><label>Airfield Lechfeld</label> <measure><num/><unit unitRef="#priority-rating">priority</unit></measure><p>The Messerschmitt concern of Augsburg have an aircraft experimental station on the G.A.F. Airfield at Lechfeld. It is believed that the experimental station is mainly engaged on the development of aircraft proto-types.</p></item>
+</list></item>
+</list></item>
 <item n="LEHRTE"><placeName><settlement><pb n="427" xml:id="page_427" facs="https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/454586"/>LEHRTE</settlement><region>Westphalia</region><geo
 decls="#WGS84">52.21,9.58</geo><dimensions
 type="distance-from-london">
@@ -7639,7 +7654,12 @@ decls="#WGS84"/><dimensions type="distance-from-london">
 <dim unit="miles"/>
 </dimensions><population>
 <desc/>
-</population></placeName><p>Oschersleben is 20 miles West-south-west of Magdeburg and 10 miles North-east of Halberstadt. The only industry of note is the important aircraft assembly works.</p></item>
+</population></placeName><p>Oschersleben is 20 miles West-south-west of Magdeburg and 10 miles North-east of Halberstadt. The only industry of note is the important aircraft assembly works.</p><list type="industries_infrastructure">
+<item><label n="Aircraft_and_Aero-Engines">Aircraft and Aero-Engines</label>
+<list type="companies_public-facilities">
+<item><label>AGO Oschersleben</label> <measure><num>(2)</num><unit unitRef="#priority-rating">priority</unit></measure><p>The AGO Flugzeugwerke G.m.b.H, which belonged to the Gesellschaft für Elektrische Unternehmungen A.G. now in turn taken over by A.E.G. have a fighter aircraft works in Oschersleben, of the first importance. Several thousand workers are reported to be employed. Early in the war it built Me 109's under license, but was turned over in 1942 to F.W. 190's, for which it is now one of the smaller assembly units. The factory is largely self-contained as regards the manufacture, finishing and assembly of the major airframe components.</p></item>
+</list></item>
+</list></item>
 <item n="OSNABRÜCK"><placeName><settlement><pb n="538" xml:id="page_538" facs="https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/454697"/>OSNABRÜCK</settlement><region>Hannover</region><geo
 decls="#WGS84">52.15,8.5</geo><dimensions
 type="distance-from-london">
