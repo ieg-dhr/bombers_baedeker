@@ -9,6 +9,7 @@
 * Veröffentlicht auf Zenodo: [10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563) (Version v3, 2026), zusammen mit dem Schema und dem Änderungsverzeichnis
 * Frühere Versionen: [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486) (Version v2, 2026) und [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022). Die Änderungen stehen in [tei/CHANGELOG.md](tei/CHANGELOG.md).
 * Immer zur neuesten Version führt [10.5281/zenodo.7056749](https://doi.org/10.5281/zenodo.7056749).
+* Version v4 ist in Vorbereitung. Dieses Repository enthält bereits ihren Stand. Zum Zitieren bitte v3 verwenden.
 
 Die Koordinaten stehen in der Form des Originals (Grad und Minuten) in der Datei, daneben umgerechnet in Dezimalgrad. Umrechnungen und Korrekturen offensichtlicher Fehler sind als Ergänzungen des DH Lab gekennzeichnet (`resp="#DHLab"`). Die Regeln dafür stehen im TEI-Header unter `editorialDecl`.
 

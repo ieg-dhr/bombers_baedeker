@@ -1,5 +1,73 @@
 # Änderungen an der TEI-Fassung
 
+## Version v4 (in Vorbereitung)
+
+Änderungen gegenüber der Version v3 ([10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563)). Jede geänderte Stelle wurde am Digitalisat geprüft.
+
+Leitregel: Fehler des Drucks bleiben in der TEI-Datei stehen. Eine Berichtigung ist eine Änderung und wird als solche gekennzeichnet (`sic` und `corr`, mit `resp="#DHLab"`).
+
+### Druckfehler und Schreibungen des Originals wiederhergestellt
+
+An diesen Stellen hatte die Transkription den Druck ohne Kennzeichnung berichtigt oder vereinheitlicht. Jetzt steht dort wieder der gedruckte Wortlaut:
+
+| Seite | Druck, jetzt auch in der TEI-Datei | bisher |
+|---|---|---|
+| i | siebenmal „&“ in der Liste der Industriezweige | and |
+| 1 | Population 164,000 | 164,000 |
+| 10, 137 | Miles (bei der Entfernung) | miles |
+| 124 | 450 m. (bei der Entfernung) | 450 miles |
+| 124 | Wittemberg | Wittenberg |
+| 137 | Germahy | Germany |
+| 147 | "Liquid fuels" | "Liquid Fuels" |
+| 159 | propellor | propeller |
+| 182, 490 | Engineering & Armaments | Engineering and Armaments |
+| 210 | "Iron & Steel" | "Iron and Steel" |
+| 227 | motor vehicles & military transport | and |
+| 248 | specialized | specialised |
+| 285 | Gorlitz | Görlitz |
+| 359 | Gastellengo | Castellengo |
+| 454 | Mittolland | Mittelland |
+| 502 | Gebruder | Gebrüder |
+| 588 | Glesenkirchen | Gelsenkirchen |
+| 595 | Iron & Steel | Iron, Steel and Ferro-Alloys |
+| 667 | Thuringer | Thüringer |
+| 678 | Rheinmettal-Borsig | Rheinmetall-Borsig |
+| 683 | Wurttemberg | Württemberg |
+
+* Zwei Branchenüberschriften haben jetzt die gedruckte Form in `orig`: „Non-Ferrous Metal Manufacture and Fabrikation“ (S. 19) und „Stuffs“ (S. 600, für „Foodstuffs“).
+* **Geislingen (S. 257/258):** Der Druck gibt die Überschrift „Iron and Steel“ und den Kopf des ersten Eintrags zweimal, am Ende von S. 257 und noch einmal auf S. 258. Bisher fehlte die erste Stelle. Sie steht jetzt in `sic`, das leere `corr` daneben zeigt an, dass sie doppelt ist.
+* **Regionen der Orte:** Fünf Regionen sind im Druck groß geschrieben (Häusern, Oberhausen, Obernburg/Main, Ruhland-Schwarzheide, Ruhr), jetzt mit `orig` und `reg`. Bei Werdohl steht im Druck „Wesphalia“, jetzt mit `sic` und `corr`. Bei Remscheid, Rummenohl und Siegmar-Schönau nennt der Druck keine Region, die Angabe steht deshalb in `supplied`.
+* **Titelei und Vorwort:** „PART I“ und „PART II“, die Satzzeichen beim Herausgeber und die fehlende Überschrift „PREFACE“. Der Header erklärt jetzt auch das Zeichen `[xxx]` im Vorwort: Dort ist eine Ecke des Blattes herausgeschnitten.
+
+### Lesefehler der Transkription berichtigt
+
+* **Zahlen:** S. 78 „90 coke ovens“ statt 30, S. 169 „1,300,000 tons“ statt 1,700,000, S. 183 „13 furnaces“ statt 43, S. 316 „Since 1940“ statt 1943, S. 672 „300 workers“ statt 500.
+* **Wörter:** S. 18 Some, 33 small, 47 of, 65 Lying, 78 MW, 80 Carolinenglück, 86 Prosper, 116 located, 173 furnaces, 186 some, 228 ammunition, 240 Limmer, 255 Gummiwarenfabrik, 256 clock, 290 „many of these“, 438 Döhner, 441 junction, 445 arms, 446 Lübeck und suburb, 449 and, 454 Station 'Mikramag', 474 und 518 Elektrizitäts, 517 type, 531 This, 539 kV (zweimal), 559 Rastenburg, 574 Remscheid, 585 programme, 614 roller, 653 joins, 666 Lindenstr., 699 Gampel, 737 Metallwerke.
+* **Register:** S. 763 Emsdetten, 764 Garmisch, 771 Neubrandenburg, 781 Arnimswalde, 782 Saalfeld, 783 Bohlitz und Brambauer, 788 Grasbrook, 790 Herrnhütte, 791 Westphalia, 793 Kleiner Grasbrook, 794 Hanover, 795 Uerdingen, 799 Pieschen, 808 Wüstergiersdorf.
+* 26 Gedankenstriche und zwei typografische Anführungszeichen stammten aus der Texterkennung. Die Schreibmaschine hat nur Bindestrich und gerade Anführungszeichen, so stehen sie jetzt auch in der TEI-Datei. Auf S. 703 ist ein überzähliges Komma entfernt („Hibernia synthetic-ammonia plant“).
+* **Offenbach (S. 529/530):** Der Seitenumbruch 530 saß eine Zeile zu früh.
+
+### Anmerkungen zu Koordinaten
+
+Bei drei Orten liegen die gedruckten Koordinaten weit neben dem Ort. Sie sind nicht berichtigt, weil der Druck nicht erkennen lässt, wie der Fehler entstanden ist. Eine Anmerkung des DH Lab (`note type="editorial"`) weist darauf hin. Auch die Dezimalgrade folgen weiter dem Druck.
+
+| Ort | im Druck | Lage auf der beigegebenen Karte „German Industrial Towns“ |
+|---|---|---|
+| Bergedorf (S. 29) | 50° 30' N. 10° 50' E | etwa 53° 29' N. 10° 11' E |
+| Hof (S. 361) | 50° 20' N. 12° 25' E | etwa 50° 16' N. 11° 52' E |
+| Teningen (S. 670) | 48° 45' N. 7° 55' E | etwa 48° 5' N. 7° 45' E |
+
+### Wie geprüft wurde
+
+* Alle 842 Seiten wurden neu mit Texterkennung gelesen, je nach Seite drei- bis fünfmal. Diese Lesungen und der ursprüngliche OCR-Text wurden Wort für Wort mit der Transkription verglichen.
+* Rund 3.700 Stellen, an denen die Lesungen von der Transkription abweichen, wurden am Digitalisat angesehen, darunter alle Umlaute, die keine Lesung bestätigt.
+* Nicht einzeln angesehen wurden Abweichungen, die nur typische Verwechslungen der Texterkennung zeigen, etwa c, e und o.
+* Satzzeichen wurden nicht durchgehend geprüft. Einzelne weitere Fehler lassen sich nicht ausschließen.
+
+### Unverändert
+
+IDs, Zahl und Reihenfolge der Einträge und alle übrigen Koordinaten sind gegenüber v3 unverändert.
+
 ## Version v3 (22. Dezember 2026)
 
 DOI: [10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563)
