@@ -10,3 +10,4 @@ year | content
 2023 | <a href="https://github.com/ieg-dhr/QTEI">Quick TEI (QTEI).</a> A lightweight tool to visualize your TEI documents easily. Emerged from work on the Bomber's Baedeker.
 2026 | <a href="https://doi.org/10.5281/zenodo.25518486">The Bomber's Baedeker, TEI/XML edition, version v2</a>, revised and corrected
 2026 | <a href="https://doi.org/10.5281/zenodo.25521563">The Bomber's Baedeker, TEI/XML edition, version v3</a>, with permanent identifiers and marked departures from the print
+2026 | <a href="https://doi.org/10.5281/zenodo.25542120">The Bomber's Baedeker, TEI/XML edition, version v4</a>, with the wording of the print restored and errors of the transcription corrected

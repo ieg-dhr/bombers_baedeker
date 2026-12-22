@@ -6,14 +6,13 @@
 
 **[tei/bombers_baedeker.xml](tei/bombers_baedeker.xml)** ist die maßgebliche Fassung: beide Bände mit Register, Seitenumbrüchen und Links zum [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051).
 
-* Veröffentlicht auf Zenodo: [10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563) (Version v3, 2026), zusammen mit dem Schema und dem Änderungsverzeichnis
-* Frühere Versionen: [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486) (Version v2, 2026) und [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022). Die Änderungen stehen in [tei/CHANGELOG.md](tei/CHANGELOG.md).
+* Veröffentlicht auf Zenodo: [10.5281/zenodo.25542120](https://doi.org/10.5281/zenodo.25542120) (Version v4, 2026), zusammen mit dem Schema und dem Änderungsverzeichnis
+* Frühere Versionen: [10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563) (Version v3, 2026), [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486) (Version v2, 2026) und [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022). Die Änderungen stehen in [tei/CHANGELOG.md](tei/CHANGELOG.md).
 * Immer zur neuesten Version führt [10.5281/zenodo.7056749](https://doi.org/10.5281/zenodo.7056749).
-* Version v4 ist in Vorbereitung. Dieses Repository enthält bereits ihren Stand. Zum Zitieren bitte v3 verwenden.
 
 Die Koordinaten stehen in der Form des Originals (Grad und Minuten) in der Datei, daneben umgerechnet in Dezimalgrad. Umrechnungen und Korrekturen offensichtlicher Fehler sind als Ergänzungen des DH Lab gekennzeichnet (`resp="#DHLab"`). Die Regeln dafür stehen im TEI-Header unter `editorialDecl`.
 
-Maßgebliche Vorlage des Textes ist das [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051). Ab Version v3 sind Abweichungen vom Druck im Text gekennzeichnet: `orig`/`reg` für vereinheitlichte Formen, `sic`/`corr` für Berichtigungen, `supplied` für Ergänzungen.
+Maßgebliche Vorlage des Textes ist das [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051). Ab Version v3 sind Abweichungen vom Druck im Text gekennzeichnet: `orig`/`reg` für vereinheitlichte Formen, `sic`/`corr` für Berichtigungen, `supplied` für Ergänzungen. Fehler des Drucks bleiben stehen. Anmerkungen des DH Lab stehen in `note type="editorial"`.
 
 Orte und Einträge haben ab Version v3 feste IDs (`xml:id`), zum Beispiel `kassel` für den Ort und `kassel.10` für einen Eintrag. Einmal vergebene IDs bleiben unverändert.
 
@@ -31,7 +30,7 @@ Datenmodell und Transformation stammen von [textloop](https://textloop.de/) (Mar
 
 ## Zitieren
 
-> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v3. Zenodo, 2026. https://doi.org/10.5281/zenodo.25521563
+> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v4. Zenodo, 2026. https://doi.org/10.5281/zenodo.25542120
 
 Die Angaben stehen maschinenlesbar in [CITATION.cff](CITATION.cff).
 

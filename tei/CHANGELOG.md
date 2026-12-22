@@ -1,6 +1,8 @@
 # Änderungen an der TEI-Fassung
 
-## Version v4 (in Vorbereitung)
+## Version v4 (22. Dezember 2026)
+
+DOI: [10.5281/zenodo.25542120](https://doi.org/10.5281/zenodo.25542120)
 
 Änderungen gegenüber der Version v3 ([10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563)). Jede geänderte Stelle wurde am Digitalisat geprüft.
 
