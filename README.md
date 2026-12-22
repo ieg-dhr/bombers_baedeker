@@ -13,6 +13,8 @@
 
 Die Koordinaten stehen in der Form des Originals (Grad und Minuten) in der Datei, daneben umgerechnet in Dezimalgrad. Umrechnungen und Korrekturen offensichtlicher Fehler sind als Ergänzungen des DH Lab gekennzeichnet (`resp="#DHLab"`). Die Regeln dafür stehen im TEI-Header unter `editorialDecl`.
 
+Maßgebliche Vorlage des Textes ist das [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051). Ab Version v3 sind Abweichungen vom Druck im Text gekennzeichnet: `orig`/`reg` für vereinheitlichte Formen, `sic`/`corr` für Berichtigungen, `supplied` für Ergänzungen.
+
 Orte und Einträge haben ab Version v3 feste IDs (`xml:id`), zum Beispiel `kassel` für den Ort und `kassel.10` für einen Eintrag. Einmal vergebene IDs bleiben unverändert.
 
 Prüfen lässt sich die Datei mit dem Projektschema:
