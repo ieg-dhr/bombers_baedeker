@@ -1,5 +1,48 @@
 # Änderungen an der TEI-Fassung
 
+## Version v3 (in Vorbereitung)
+
+Änderungen gegenüber der Version v2. Alle Eingriffe in Einträge wurden am Digitalisat geprüft.
+
+### Feste IDs
+
+**Achtung bei automatischer Auswertung:** Die Zahl der Einträge steigt von 3.128 auf 3.178, siehe unten.
+
+* Jeder Ort und jeder Eintrag hat jetzt eine feste `xml:id`, zum Beispiel `kassel` und `kassel.10`. Die IDs sind eine Ergänzung des DH Lab.
+* Gezählt wurde einmalig in der Reihenfolge des Drucks. Die Nummern bleiben künftig unverändert, auch wenn Einträge hinzukommen oder wegfallen.
+* Die vier Kraftwerke, die in Herne unter einem Eintrag aufgezählt sind, heißen `herne.4.1` bis `herne.4.4`.
+
+### Einwohnerzahlen wie im Druck
+
+* 511 Einwohnerzahlen haben wieder das Komma des Originals: 8,000 statt 8.000. Grundlage ist der OCR-Text. Wo er unklar war, entschied das Digitalisat. Forbach steht im Druck ohne Trennzeichen (2800).
+* Fallersleben: 39,000 statt 30.000.
+
+### Einträge, die in anderen steckten
+
+Bei der automatischen Aufbereitung wurden Einträge an der Priorität getrennt. Nennt der Druck keine Priorität, geriet der Eintrag in die Beschreibung oder in das Namensfeld seines Nachbarn. Der Text war vorhanden, aber nicht als Eintrag ausgezeichnet. 51 Einträge sind jetzt eigenständig:
+
+* **Bisher in der Ortsbeschreibung.** Der Druck hat hier keine Branchenüberschrift, deshalb steht auch in der TEI-Datei keine: Böblingen (1), Eisenberg (1), Mannheim (1 bis 6), Mechernich (1), Mittweida (1), Niesky (1), Nordhausen (1 bis 6), Wasseralfingen (1).
+* **Bisher in einem anderen Eintrag:** `berlin.137`, `berlin.182`, `bitterfeld.8`, `breslau.5`, `castrop-rauxel.1`, `dortmund.7`, `dortmund.39`, `dortmund.61`, `frankfort-on-main.20`, `gelsenkirchen.31`, `goslar.4`, `hamburg.17`, `hamburg.25`, `hamburg.112`, `hamburg.114`, `hanau.7`, `hanau.10`, `hanover.32`, `kassel.11`, `koblenz.4`, `koeln-am-rhein.21`, `kosel.2`, `kosel.3`, `krefeld.1`, `mannheim.37`, `muelheim-ruhr.6`, `riesa.4`, `weida.2`, `witten.2`, `witten.8`, `wuerzburg.24`, `wuerzburg.28`, `zella-mehlis.1`.
+
+Ein doppelter Eintrag in Braunschweig (Brunswick-Ost) ist entfallen. Der Druck hat ihn nur einmal.
+
+### Name und Beschreibung richtig getrennt
+
+* Bei 15 Einträgen stand der Anfang des Namens noch im Eintrag davor, meist nach einer Abkürzung wie „Gebr.“ oder „vorm.“: `augsburg.15`, `berlin.18`, `berlin.123`, `berlin.143`, `essen.4`, `frankfort-on-main.32`, `fuerstenwalde.7`, `hamburg.32`, `hamburg.76`, `koeln-am-rhein.15`, `koeln-am-rhein.18`, `koeln-am-rhein.20`, `koeln-am-rhein.32`, `remscheid.20`, `solingen-and-district.18`.
+* Weitere falsche Grenzen berichtigt: `frankfort-on-main.21`, `frankfort-on-main.23`, `hamburg.60`, `hamburg.92`, `hamburg.113`, `hamburg.115`, `herne.4`, `koeln-am-rhein.22`, `koeln-am-rhein.23`, `remscheid.7`, `remscheid.8`, `velbert.3`, `velbert.4`, `waldenburg.1`, `waldenburg.2`, `worms.4`, `worms.5`.
+* Wo der Druck nur eine Lage und keinen Namen nennt, steht im `label` jetzt nur die Lage: `aschaffenburg.4` bis `aschaffenburg.6`, `braunschweig.3`.
+* Mannheim: Die Einleitung zu „Foodstuffs“ steht als eigener Absatz vor den Einträgen. Der Seitenumbruch 464 steht jetzt richtig vor „Inland Port Rheinau“.
+
+### Schreibfehler der Transkription
+
+* `kassel.10`: „Henschel“ statt „enschel“, Schlusspunkt ergänzt. `kassel.9`: überzähliges „H“ entfernt, „programme“ statt „progranme“.
+* `breslau.5`: „are of local importance only.“ statt „are. of local importance only“.
+* Prioritäten „(—)“ und „()-)“ im Text sind jetzt als „(-)“ ausgezeichnet: `dortmund.61`, `hanover.32`, `riesa.4`, `weida.2`.
+
+### Unverändert
+
+Alle übrigen Teile des transkribierten Textes entsprechen der Version v2. Das Schema wurde nicht geändert.
+
 ## Version v2 (22. Dezember 2026)
 
 DOI: [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486)
