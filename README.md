@@ -6,8 +6,9 @@
 
 **[tei/bombers_baedeker.xml](tei/bombers_baedeker.xml)** ist die maßgebliche Fassung: beide Bände mit Register, Seitenumbrüchen und Links zum [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051).
 
-* Veröffentlicht auf Zenodo: [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022)
-* Die Datei in diesem Repository enthält Korrekturen, die in der Zenodo-Version v1 noch fehlen. Sie sind in [tei/CHANGELOG.md](tei/CHANGELOG.md) verzeichnet.
+* Veröffentlicht auf Zenodo: [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486) (Version v2, 2026), zusammen mit dem Schema und dem Änderungsverzeichnis
+* Frühere Version: [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022). Die Änderungen stehen in [tei/CHANGELOG.md](tei/CHANGELOG.md).
+* Immer zur neuesten Version führt [10.5281/zenodo.7056749](https://doi.org/10.5281/zenodo.7056749).
 
 Die Koordinaten stehen in der Form des Originals (Grad und Minuten) in der Datei, daneben umgerechnet in Dezimalgrad. Umrechnungen und Korrekturen offensichtlicher Fehler sind als Ergänzungen des DH Lab gekennzeichnet (`resp="#DHLab"`). Die Regeln dafür stehen im TEI-Header unter `editorialDecl`.
 
@@ -25,7 +26,7 @@ Datenmodell und Transformation stammen von [textloop](https://textloop.de/) (Mar
 
 ## Zitieren
 
-> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v1. Zenodo, 2022. https://doi.org/10.5281/zenodo.7056750
+> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v2. Zenodo, 2026. https://doi.org/10.5281/zenodo.25518486
 
 Die Angaben stehen maschinenlesbar in [CITATION.cff](CITATION.cff).
 
@@ -136,7 +137,7 @@ Als letzten Schritt wird die XML-Datei exportiert und entstandene HTML-Entitäte
 
 Diese Änderungen sind notwendig, damit die Python-Pipeline fehlerfrei laufen kann:
 
-1. "PRIORITY RATING" der "LOCATIONS" wurden mit "(N/A)" aufgefüllt, wenn keine Priorität angegeben wurden.
+1. "PRIORITY RATING" der "LOCATIONS" wurden mit "(N/A)" aufgefüllt, wenn keine Priorität angegeben wurden. (In der TEI-Fassung ab Version v2 wieder entfernt.)
 
 2. Mehrfachklammern 
 )								(3)
