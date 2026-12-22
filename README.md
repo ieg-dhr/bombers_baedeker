@@ -6,10 +6,9 @@
 
 **[tei/bombers_baedeker.xml](tei/bombers_baedeker.xml)** ist die maßgebliche Fassung: beide Bände mit Register, Seitenumbrüchen und Links zum [Digitalisat der Universitätsbibliothek Mainz](https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/titleinfo/452051).
 
-* Veröffentlicht auf Zenodo: [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486) (Version v2, 2026), zusammen mit dem Schema und dem Änderungsverzeichnis
-* Frühere Version: [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022). Die Änderungen stehen in [tei/CHANGELOG.md](tei/CHANGELOG.md).
+* Veröffentlicht auf Zenodo: [10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563) (Version v3, 2026), zusammen mit dem Schema und dem Änderungsverzeichnis
+* Frühere Versionen: [10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486) (Version v2, 2026) und [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022). Die Änderungen stehen in [tei/CHANGELOG.md](tei/CHANGELOG.md).
 * Immer zur neuesten Version führt [10.5281/zenodo.7056749](https://doi.org/10.5281/zenodo.7056749).
-* Version v3 ist in Vorbereitung. Dieses Repository enthält bereits ihren Stand. Zum Zitieren bitte v2 verwenden.
 
 Die Koordinaten stehen in der Form des Originals (Grad und Minuten) in der Datei, daneben umgerechnet in Dezimalgrad. Umrechnungen und Korrekturen offensichtlicher Fehler sind als Ergänzungen des DH Lab gekennzeichnet (`resp="#DHLab"`). Die Regeln dafür stehen im TEI-Header unter `editorialDecl`.
 
@@ -31,7 +30,7 @@ Datenmodell und Transformation stammen von [textloop](https://textloop.de/) (Mar
 
 ## Zitieren
 
-> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v2. Zenodo, 2026. https://doi.org/10.5281/zenodo.25518486
+> Wübbena, Thorsten; Gödel, Martina: The Bomber's Baedeker. A Guide to the Economic Importance of German Towns and Cities. Version v3. Zenodo, 2026. https://doi.org/10.5281/zenodo.25521563
 
 Die Angaben stehen maschinenlesbar in [CITATION.cff](CITATION.cff).
 

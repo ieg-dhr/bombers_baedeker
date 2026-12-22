@@ -1,8 +1,8 @@
 # Änderungen an der TEI-Fassung
 
-## Version v3 (in Vorbereitung)
+## Version v3 (22. Dezember 2026)
 
-Reservierte DOI, bis zur Veröffentlichung nicht aktiv: 10.5281/zenodo.25521563
+DOI: [10.5281/zenodo.25521563](https://doi.org/10.5281/zenodo.25521563)
 
 Änderungen gegenüber der Version v2 ([10.5281/zenodo.25518486](https://doi.org/10.5281/zenodo.25518486)). Alle Eingriffe in Einträge und alle berichtigten Schreibungen wurden am Digitalisat geprüft, bei Einwohnerzahlen und Schlusspunkten dient der OCR-Text als Grundlage.
 
