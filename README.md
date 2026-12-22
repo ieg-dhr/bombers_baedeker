@@ -9,6 +9,8 @@
 * Veröffentlicht auf Zenodo: [10.5281/zenodo.7056750](https://doi.org/10.5281/zenodo.7056750) (Version v1, 2022)
 * Die Datei in diesem Repository enthält Korrekturen, die in der Zenodo-Version v1 noch fehlen. Sie sind in [tei/CHANGELOG.md](tei/CHANGELOG.md) verzeichnet.
 
+Die Koordinaten stehen in der Form des Originals (Grad und Minuten) in der Datei, daneben umgerechnet in Dezimalgrad. Umrechnungen und Korrekturen offensichtlicher Fehler sind als Ergänzungen des DH Lab gekennzeichnet (`resp="#DHLab"`). Die Regeln dafür stehen im TEI-Header unter `editorialDecl`.
+
 Prüfen lässt sich die Datei mit dem Projektschema:
 
 ```
@@ -49,7 +51,7 @@ Ordner | Inhalt
 `city_index/` | Städteregister
 `extract_city_page_url/` | Zuordnung der Seiten zu den Links der UB Mainz
 `preprocessing_algorithm/` | Skript zur Bereinigung des OCR-Textes
-`visualisation/` | Koordinaten für den DARIAH-DE Geo-Browser
+`visualisation/` | Karten der Orte und Koordinaten für den DARIAH-DE Geo-Browser, siehe [visualisation/README.md](visualisation/README.md)
 `docs/` | Projektseite (GitHub Pages)
 
 ## Automatische Extraktion strukturierter Daten mit Python
