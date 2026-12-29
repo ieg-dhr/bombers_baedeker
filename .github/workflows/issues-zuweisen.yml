@@ -1,0 +1,29 @@
+# Weist jedes neu angelegte Issue dem Nutzer „wuebbena“ zu.
+# Issues, die ein Workflow mit dem GITHUB_TOKEN anlegt, lösen diese Action nicht
+# aus; solche Workflows müssen die Zuweisung beim Anlegen selbst mitgeben.
+
+name: Issues zuweisen
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  zuweisen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Issue zuweisen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMMER: ${{ github.event.issue.number }}
+          NUTZER: wuebbena
+        # GitHub übergeht nicht zuweisbare Nutzer ohne Fehlermeldung. Deshalb prüft
+        # grep die Antwort, und der Lauf schlägt fehl, wenn die Zuweisung fehlt.
+        run: |
+          gh api --method POST "repos/$GITHUB_REPOSITORY/issues/$NUMMER/assignees" \
+            -f "assignees[]=$NUTZER" --jq '.assignees[].login' | grep -ix "$NUTZER"
