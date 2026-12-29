@@ -1,5 +1,9 @@
 # Änderungen an der TEI-Fassung
 
+## Seit Version v4, noch nicht veröffentlicht
+
+* **Vorwort (S. i):** Der Seitenumbruch steht jetzt in der Überschrift „PREFACE“, wie bei „INDEX A“ und „INDEX B“. Bisher folgte er erst danach, die Überschrift gehörte dadurch zur Titelseite. Am Wortlaut ändert sich nichts.
+
 ## Version v4 (22. Dezember 2026)
 
 DOI: [10.5281/zenodo.25542120](https://doi.org/10.5281/zenodo.25542120)
